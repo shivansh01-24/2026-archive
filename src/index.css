@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: #0e0f11;
+    color: #f3efe6;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-image:
+      radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.08), transparent 36%),
+      radial-gradient(circle at 86% 18%, rgba(234, 88, 12, 0.06), transparent 34%);
+    background-attachment: fixed;
+  }
+}
+
+.archive-card {
+  background: linear-gradient(180deg, rgba(255, 252, 245, 0.035), rgba(255, 252, 245, 0.015));
+  border: 1px solid rgba(243, 239, 230, 0.1);
+  transition: border-color 180ms ease, transform 180ms ease, background 180ms ease;
+}
+
+.archive-card:hover {
+  border-color: rgba(245, 158, 11, 0.42);
+  transform: translateY(-2px);
+}
